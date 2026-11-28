@@ -610,7 +610,7 @@ function renderNewCaseModal() {
 
           <div class="modal-actions-bar full-width">
             <button type="button" class="btn btn-secondary" data-action="close-modal">Cancelar</button>
-            <button type="submit" class="btn btn-primary">Protocolar Chamado</button>
+            <button type="submit" class="btn btn-primary">Registrar Chamado</button>
           </div>
         </form>
       </div>
