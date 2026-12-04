@@ -41,7 +41,7 @@ O sistema foi redesenhado e simplificado para refletir a rotina real de coordena
 ## 🧭 As Duas Visões Operacionais do Sistema
 
 1. **Central de Manifestações dos Polos:**
-   * Tabela gerencial com filtros por Polo (Norte, Centro, Sul, Leste), Categoria, Prioridade e Status;
+   * Tabela gerencial com busca textual e filtros por Unidade (Polo Digital Norte, Polo Digital Leste, Cooperativa Terra Viva, Cozinha Comunitária e Ateliê Comunitário), Tipo, Canal e Status;
    * Painel de detalhes com 3 blocos diretos: (1) Relato do Cidadão, (2) Diagnóstico Operacional & Ação Imediata de Contenção, (3) Resolução e Custo de Apoio;
    * Modal para abertura rápida de novas ocorrências via balcão presencial ou WhatsApp.
 
