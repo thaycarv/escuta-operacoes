@@ -23,7 +23,7 @@ Manifestações de beneficiários de programas comunitários chegam fragmentadas
 
 ## 🧭 Arquitetura Baseada em Benchmarks Reais (Fala.BR, Movidesk & Zendesk)
 
-O sistema foi redesenhado e simplificado para refletir a rotina real de coordenações operacionais e ouvidorias públicas (Plataforma Fala.BR / CGU, Movidesk e Zendesk), eliminando elementos artificiais (como barras de confiança de IA e calibradores de modelo) em favor de duas esteiras diretas:
+O sistema foi estruturado para refletir a rotina real de coordenações operacionais e ouvidorias públicas (Plataforma Fala.BR / CGU, Movidesk e Zendesk), organizando o atendimento em duas esteiras diretas:
 
 ### 1. Fila de Manifestações dos Polos (Atendimento & Contenção Imediata)
 * **Tipologia Fala.BR:** Classificação em **Reclamação**, **Solicitação**, **Sugestão**, **Elogio** e **Incidente Crítico**;

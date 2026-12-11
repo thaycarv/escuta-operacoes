@@ -150,7 +150,7 @@ function shell(content, title, kicker = "Ecossistema RadarSocial · Governança 
           </div>
           <div class="topbar-actions">
             <button class="btn btn-primary" data-action="new-case-modal">
-              ${icons.plus} <span>+ Nova Manifestação</span>
+              ${icons.plus} <span>Nova Manifestação</span>
             </button>
           </div>
         </header>
