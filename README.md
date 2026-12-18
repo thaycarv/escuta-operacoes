@@ -1,10 +1,10 @@
-# RadarSocial Escuta: Ouvidoria Ativa & Voz do Beneficiário (VoC/VoB)
+# RadarSocial Escuta: Ouvidoria Ativa & Voz do Beneficiário
 
 > **Módulo Integrado ao Ecossistema RadarSocial**  
 > **Aplicação Online:** [https://thaycarv.github.io/escuta-operacoes/](https://thaycarv.github.io/escuta-operacoes/)  
 > **Autora & Coordenação Técnica:** Thayâne Carvalho (Engenharia de Produção & Nutrição)
 
-O **RadarSocial Escuta** é o módulo operacional de Ouvidoria Ativa, Gestão da Voz do Usuário/Beneficiário (VoC/VoB), diagnóstico de causa raiz e planos de melhoria contínua de processos do ecossistema **RadarSocial**.
+O **RadarSocial Escuta** é o módulo operacional de Ouvidoria Ativa, Gestão da Voz do Beneficiário, diagnóstico de causa raiz e planos de melhoria contínua de processos do ecossistema **RadarSocial**.
 
 Enquanto o **RadarSocial** atua no nível macro-estratégico (governança de programas e controle físico-financeiro) e o **RadarSocial Prioriza** atua na triagem tática de chamados dos polos, o **RadarSocial Escuta** fecha o ciclo de ponta a ponta: escuta quem utiliza os serviços comunitários, confronta a insatisfação percebida com os tempos reais do processo e alimenta planos de ação com dupla validação (satisfação do cidadão + eficiência operacional).
 
@@ -31,7 +31,7 @@ O sistema foi estruturado para refletir a rotina real de coordenações operacio
 * **Tratativa Operacional:** Registro de ação de contenção imediata, custo de apoio emergencial (quando aplicável) e comunicação oficial via WhatsApp/e-mail;
 * **Indicadores Executivos:** Indicadores de volume por prioridade (Alta, Média, Baixa), tempo médio de resposta e índice de resolução.
 
-### 2. Causa Raiz & Planos de Ação (PDCA Comunitário)
+### 2. Causa Raiz & Planos de Ação Corretiva
 * **Visão Agregada de Gargalos:** Distribuição das manifestações por temas críticos (Infraestrutura & Conectividade, Alimentação & Segurança Nutricional, Logística de Oficinas, Suporte a Bolsas & Projetos);
 * **Quadro PDCA de Ações Corretivas:** Ações estruturais em 4 estágios (*Planejada*, *Em andamento*, *Verificação* e *Concluída*);
 * **Dupla Validação de Eficácia:** Cada melhoria tem meta de percepção comunitária (redução de chamados) e meta operacional mensurável (tempo de ciclo ou conformidade técnica).
