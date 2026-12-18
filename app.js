@@ -160,7 +160,7 @@ function shell(content, title, kicker = "Ecossistema RadarSocial · Governança 
         <footer class="app-footer">
           <div class="footer-content">
             <p class="footer-signature">
-              RadarSocial Escuta · Ouvidoria Ativa &amp; Voz do Beneficiário (VoC/VoB) · Coordenação Técnica: Thayâne Carvalho (Engenharia de Produção &amp; Nutrição)
+              RadarSocial Escuta · Ouvidoria Ativa &amp; Voz do Beneficiário · Coordenação Técnica: Thayâne Carvalho (Engenharia de Produção &amp; Nutrição)
             </p>
           </div>
         </footer>
@@ -498,7 +498,7 @@ function actionsView() {
     <section class="panel">
       <div class="panel-head">
         <div>
-          <h3>Planos de Ação Corretiva em Andamento (PDCA Comunitário)</h3>
+          <h3>Planos de Ação Corretiva em Andamento</h3>
           <p>Medidas de processo para eliminar as causas raízes reincidentes identificadas nas manifestações</p>
         </div>
         <span class="badge badge-green">${state.actions.filter((a) => a.status === "Concluída").length} de ${state.actions.length} concluídas</span>
