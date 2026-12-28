@@ -107,6 +107,7 @@ const icons = {
   search: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>`,
   copy: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>`,
   plus: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>`,
+  close: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`,
 };
 
 function shell(content, title, kicker = "Ecossistema RadarSocial · Governança Territorial") {
@@ -550,7 +551,7 @@ function renderNewCaseModal() {
             <h3>Registrar Nova Manifestação Comunitária</h3>
             <p>Abertura de protocolo operacional de ouvidoria</p>
           </div>
-          <button class="modal-close-btn" data-action="close-modal">✕</button>
+          <button class="modal-close-btn" data-action="close-modal" aria-label="Fechar janela">${icons.close}</button>
         </div>
         <form id="new-case-form" class="modal-form-grid">
           <label class="form-label full-width">
